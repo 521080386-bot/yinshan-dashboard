@@ -11325,19 +11325,19 @@
     }
   ],
   "postalMonthly": {
-    "gmv": 0.0,
-    "spend": 0.0,
-    "roi": 0
+    "gmv": 726.1,
+    "spend": 429.0,
+    "roi": 1.69
   },
   "videoMonthly": {
-    "gmv": 0.0,
-    "spend": 0.0,
-    "roi": 0
+    "gmv": 12858.5,
+    "spend": 2803.22,
+    "roi": 4.59
   },
   "organicMonthly": {
-    "gmv": 0.0,
-    "spend": 0.0,
-    "roi": 0
+    "gmv": 75658.88,
+    "spend": 33274.5,
+    "roi": 2.27
   },
   "targetGmv": 3500000,
   "targetRoi": 3,
@@ -14528,7 +14528,7 @@
       "cost": 27253.06
     }
   ],
-  "fetchedAt": "2026-12-01 09:20:57",
+  "fetchedAt": "2026-12-01 09:34:45",
   "food": {
     "knownDays": [
       {

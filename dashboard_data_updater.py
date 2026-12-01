@@ -833,9 +833,17 @@ def fetch_data():
     out["anchorHistory"] = fetch_anchor_history()
 
     # 月度汇总：从 UUAtO2 每日 J/K（低GI视频号）与 M/N（冲饮视频号）汇总并计算 ROI
+    # 月初预建空行的 ROI 可能是 0，不能据此切换月份；只认实际经营数值。
     data_dates = []
     for row in rows:
-        if not row or not any(v not in (None, "") for v in row[1:]):
+        if not row:
+            continue
+        business_indexes = (1, 2, 9, 10, 12, 13, 15, 16)
+        if not any(
+            (pn(row[index]) or 0) != 0
+            for index in business_indexes
+            if len(row) > index
+        ):
             continue
         d = parse_date_cell(row[0])
         if d:
