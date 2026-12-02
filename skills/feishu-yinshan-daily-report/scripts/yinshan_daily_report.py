@@ -20,19 +20,25 @@ REPORT = "Jos6sfYSRh4eWXtZalBcoFetnCe"
 SCHEDULE = "WRHcsP1gYhSBhrtqNlvcnmPwnBh"
 HANDOFF = "shtcnwOdgFZCQAf4ZjiR5egkoTc"
 MONTHLY = "shtcnzv0loZQg1qk25PcCVonplW"
-# 月度大表按年月切换：2026-9 → YKWQjE，2026-10 → JuOLPy，2026-11 → pWpY5o
+# 月度大表按年月切换：2026-9 → YKWQjE，2026-10 → JuOLPy，2026-11 → pWpY5o，2026-12 → OJ4k6n
 MONTHLY_SHEETS = {
     (2026, 9): "YKWQjE",
     (2026, 10): "JuOLPy",
     (2026, 11): "pWpY5o",
+    (2026, 12): "OJ4k6n",
 }
 MONTHLY_FOOD_COLUMNS = {
     (2026, 9): ("K", "M", None),
     (2026, 10): ("K", "M", None),
     (2026, 11): ("J", "K", "M"),
+    (2026, 12): ("J", "K", "M"),
 }
 MONTHLY_LIVE_ROOM_COLUMNS = {
     (2026, 11): {
+        "organic": ("BS", "BU"),
+        "yinshan": ("BX", "BZ"),
+    },
+    (2026, 12): {
         "organic": ("BS", "BU"),
         "yinshan": ("BX", "BZ"),
     },

@@ -69,6 +69,7 @@ description: Fill the Yinshan Youmai Feishu daily data report from local Douyin 
 | `shtcnzv0loZQg1qk25PcCVonplW` | `YKWQjE` | 2026-9 月度大表 |
 | `shtcnzv0loZQg1qk25PcCVonplW` | `JuOLPy` | 2026-10 月度大表 |
 | `shtcnzv0loZQg1qk25PcCVonplW` | `pWpY5o` | 2026-11 月度大表 |
+| `shtcnzv0loZQg1qk25PcCVonplW` | `OJ4k6n` | 2026-12 月度大表 |
 | `shtcniNUd2HqPd8ZvZOt8btOScf` | `bea4e1` | 冲饮店直播间汇总表 |
 | `CD2psfSlghdutdt9wHmcOJaDntf` | `cdzpqi` | 食品店交班数据（主播班次） |
 
@@ -98,6 +99,9 @@ description: Fill the Yinshan Youmai Feishu daily data report from local Douyin 
 - `pWpY5o`（2026-11）：行 = `day + 4`
   - `BS/BU` 阴山优麦有机麦片 GMV/消耗；`BX/BZ` 阴山优麦直播间（低gi五黑）GMV/消耗
   - `J` 抖音GMV、`K` 全店消耗、`M` 直播时长小时；`L` ROI、`N` 小时均由公式计算
+- `OJ4k6n`（2026-12）：行 = `day + 4`，列位与 2026-11 一致
+  - `BS/BU` 阴山优麦有机麦片 GMV/消耗；`BX/BZ` 阴山优麦直播间（低gi五黑）GMV/消耗
+  - `J` 抖音GMV、`K` 全店消耗、`M` 直播时长小时；`L` ROI、`N` 小时均由公式计算
 - `weIxvN`：自动追加当日原始直播明细行
 
 ## 主播数据与算式
@@ -110,7 +114,7 @@ description: Fill the Yinshan Youmai Feishu daily data report from local Douyin 
 - 直播明细：`直播间明细` 表，账号名在 B 列，GMV 在第 26 列，投放消耗在第 44 列。
 - 罗盘：`自营成交` 表，取目标日期、`不限` 投放时段、`成交金额` 列（脚本按表头自动识别列位置，冲饮/食品罗盘列序不同也能兼容）。
 - 冲饮全店 GMV = 各载体成交金额之和；YKWQjE `D` 再扣除燕麦片/燕麦米账号 GMV。
-- 食品店 2026-11 GMV 目标为 650,000 元；后续日均 =（650,000 − 当月累计GMV）÷ 本月剩余自然日数，前端自动计算。
+- 食品店 2026-12 GMV 目标为 700,000 元；后续日均 =（700,000 − 当月累计GMV）÷ 本月剩余自然日数，前端自动计算。
 - 冲饮店汇总区“直播GMV”（`UUAtO2` D 列）= 罗盘 `自营成交` 中“直播 / 不限”的成交金额，再扣除另行展示的阴山优麦有机燕麦片、有机燕麦米和阴山优麦直播间。这样直播、短视频、商品卡、其他、图文五项才能与全店 GMV 汇总口径对齐。
 - 2026-11-12 校验示例：直播载体 `89545.70` − 有机燕麦片 `2099.10` − 阴山优麦直播间 `2921.00` = `84525.60`。
 - ROI = GMV / 千川消耗，保留 2 位小数；消耗为 0 时写 0。
