@@ -43,6 +43,12 @@ MONTHLY_LIVE_ROOM_COLUMNS = {
         "yinshan": ("BX", "BZ"),
     },
 }
+MONTHLY_PROGRESS_SHEETS = {
+    (2026, 12): "lxIQFM",
+}
+MONTHLY_FOOD_TARGETS = {
+    (2026, 12): 700_000,
+}
 MONTHLY_SHEET = "YKWQjE"  # 兼容旧引用（默认 2026-9）
 LIVE_DATA = "shtcniNUd2HqPd8ZvZOt8btOScf"
 LIVE_SHEET = "bea4e1"
@@ -458,6 +464,10 @@ def build_writes(day, offline_example=False, qianchuan_cost=None, shop="drink"):
             if qianchuan_cost is not None:
                 add((REPORT, f"{FOOD_SHOP_SHEET}!I{food_row}", [[roi(report_total_gmv, qianchuan_cost)]]))
         monthly_sheet = MONTHLY_SHEETS.get((day.year, day.month))
+        progress_sheet = MONTHLY_PROGRESS_SHEETS.get((day.year, day.month))
+        food_target = MONTHLY_FOOD_TARGETS.get((day.year, day.month))
+        if progress_sheet and food_target:
+            add((MONTHLY, f"{progress_sheet}!B4", [[food_target]]))
         if monthly_sheet:
             gmv_col, spend_col, duration_col = MONTHLY_FOOD_COLUMNS.get(
                 (day.year, day.month), ("K", "M", None)

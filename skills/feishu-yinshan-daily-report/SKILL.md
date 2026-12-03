@@ -102,6 +102,7 @@ description: Fill the Yinshan Youmai Feishu daily data report from local Douyin 
 - `OJ4k6n`（2026-12）：行 = `day + 4`，列位与 2026-11 一致
   - `BS/BU` 阴山优麦有机麦片 GMV/消耗；`BX/BZ` 阴山优麦直播间（低gi五黑）GMV/消耗
   - `J` 抖音GMV、`K` 全店消耗、`M` 直播时长小时；`L` ROI、`N` 小时均由公式计算
+  - 每次写食品日报时校验 `lxIQFM!B4` 的 2026-12 GMV 目标为 `700000`
 - `weIxvN`：自动追加当日原始直播明细行
 
 ## 主播数据与算式
