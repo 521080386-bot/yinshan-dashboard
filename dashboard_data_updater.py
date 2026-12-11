@@ -576,7 +576,7 @@ def parse_food_anchor_name(header):
 
 def fetch_food_anchor_blocks_cdzpqi():
     """从 cdzpqi 交班数据读取食品店主播班次块（优先）。"""
-    values = lark_read(FOOD_DAILY, f"{FOOD_ANCHOR_SHEET}!A1:I500", identity="user", timeout=30)
+    values = lark_read(FOOD_DAILY, f"{FOOD_ANCHOR_SHEET}!A1:I1000", identity="user", timeout=30)
     if not values:
         return {}
     cells = {}
