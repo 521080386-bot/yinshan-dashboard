@@ -1572,6 +1572,17 @@
       "card": 6088.2,
       "other": 2527.57,
       "graphic": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "day": 22,
+      "dv": 89739.71,
+      "sp": 33222.43,
+      "live": 80451.91,
+      "short_video": 1509.2,
+      "card": 5512.5,
+      "other": 2266.1,
+      "graphic": 0.0
     }
   ],
   "organicHistory": [
@@ -2120,6 +2131,13 @@
       "gmv": 1654.5,
       "spend": 763.81,
       "roi": 2.17
+    },
+    {
+      "date": "2026-12-22",
+      "day": 22,
+      "gmv": 2420.6,
+      "spend": 1162.65,
+      "roi": 2.08
     }
   ],
   "postalHistory": [
@@ -2450,58 +2468,58 @@
     }
   ],
   "latest": {
-    "date": "2026-12-21",
-    "day": 21,
-    "b": 81444.96,
-    "c": 27895.03,
-    "d": 72165.89,
-    "e": 663.3,
-    "f": 6088.2,
-    "g": 2527.57,
+    "date": "2026-12-22",
+    "day": 22,
+    "b": 89739.71,
+    "c": 33222.43,
+    "d": 80451.91,
+    "e": 1509.2,
+    "f": 5512.5,
+    "g": 2266.1,
     "h": 0.0
   },
   "postal": {
     "gmv": 0,
-    "spend": 17.21,
+    "spend": 12.17,
     "roi": 0.0
   },
   "video": {
-    "gmv": 1009.0,
-    "spend": 224.66,
-    "roi": 4.49
+    "gmv": 299.7,
+    "spend": 143.78,
+    "roi": 2.08
   },
   "organic": {
-    "gmv": 1654.5,
-    "spend": 763.81,
-    "roi": 2.17
+    "gmv": 2420.6,
+    "spend": 1162.65,
+    "roi": 2.08
   },
   "anchors": [
     {
-      "name": "范娇丽",
-      "gmv": 18004.0,
-      "spend": 7010.54,
-      "roi": 2.57,
-      "hours": 4.5
-    },
-    {
       "name": "张铭",
-      "gmv": 16570.0,
-      "spend": 6932.46,
-      "roi": 2.39,
+      "gmv": 20287.0,
+      "spend": 8615.06,
+      "roi": 2.35,
       "hours": 4.5
     },
     {
       "name": "沈红映",
-      "gmv": 17938.0,
-      "spend": 7088.0,
-      "roi": 2.53,
+      "gmv": 24903.0,
+      "spend": 9604.54,
+      "roi": 2.59,
       "hours": 4.5
     },
     {
       "name": "高玉霞",
-      "gmv": 18477.0,
-      "spend": 6367.0,
-      "roi": 2.9,
+      "gmv": 20158.0,
+      "spend": 8176.4,
+      "roi": 2.47,
+      "hours": 4.5
+    },
+    {
+      "name": "杨琼",
+      "gmv": 14361.0,
+      "spend": 5461.0,
+      "roi": 2.63,
       "hours": 4.5
     }
   ],
@@ -12454,28 +12472,67 @@
           "spend": 9604.54,
           "roi": 2.59,
           "hours": 4.5
+        },
+        {
+          "name": "高玉霞",
+          "gmv": 20158.0,
+          "spend": 8176.4,
+          "roi": 2.47,
+          "hours": 4.5
+        },
+        {
+          "name": "杨琼",
+          "gmv": 14361.0,
+          "spend": 5461.0,
+          "roi": 2.63,
+          "hours": 4.5
         }
       ]
     }
   ],
   "postalMonthly": {
     "gmv": 1098.7,
-    "spend": 642.5,
-    "roi": 1.71
+    "spend": 654.67,
+    "roi": 1.68
   },
   "videoMonthly": {
-    "gmv": 16032.8,
-    "spend": 4219.2,
-    "roi": 3.8
+    "gmv": 16332.5,
+    "spend": 4362.98,
+    "roi": 3.74
   },
   "organicMonthly": {
-    "gmv": 42507.89,
-    "spend": 19547.03,
+    "gmv": 44928.49,
+    "spend": 20709.68,
     "roi": 2.17
   },
   "targetGmv": 3500000,
   "targetRoi": 3,
   "funnel": {
+    "exposure": 177602.0,
+    "views": 16348.0,
+    "prod_exposure": 15280.0,
+    "prod_click": 4211.0,
+    "buyers": 791.0,
+    "exposure_count": 379224.0,
+    "watch_count": 30942.0,
+    "comments": 1262.0,
+    "new_live_group": 1.0,
+    "new_fans": 157.0,
+    "new_shopping_group": 4.0,
+    "avg_stay_min": 1.87,
+    "rate_view": 9.2,
+    "rate_prod_exposure": 93.47,
+    "rate_click": 27.56,
+    "rate_buy": 18.78,
+    "rate_total": 0.45,
+    "rate_watch_buy": 2.56,
+    "interactions": 1424.0,
+    "rate_watch_view_times": 8.16,
+    "rate_watch_interaction": 4.6,
+    "rate_exposure_interaction": 0.38,
+    "date": "20261222"
+  },
+  "funnelPrev": {
     "exposure": 154772.0,
     "views": 14615.0,
     "prod_exposure": 13617.0,
@@ -12499,31 +12556,6 @@
     "rate_watch_interaction": 5.62,
     "rate_exposure_interaction": 0.46,
     "date": "20261221"
-  },
-  "funnelPrev": {
-    "exposure": 191113.0,
-    "views": 17703.0,
-    "prod_exposure": 16008.0,
-    "prod_click": 4572.0,
-    "buyers": 920.0,
-    "exposure_count": 406672.0,
-    "watch_count": 33585.0,
-    "comments": 1021.0,
-    "new_live_group": 0.0,
-    "new_fans": 168.0,
-    "new_shopping_group": 2.0,
-    "avg_stay_min": 1.64,
-    "rate_view": 9.26,
-    "rate_prod_exposure": 90.43,
-    "rate_click": 28.56,
-    "rate_buy": 20.12,
-    "rate_total": 0.48,
-    "rate_watch_buy": 2.74,
-    "interactions": 1191.0,
-    "rate_watch_view_times": 8.26,
-    "rate_watch_interaction": 3.55,
-    "rate_exposure_interaction": 0.29,
-    "date": "20261220"
   },
   "liveHistory": [
     {
@@ -16059,9 +16091,28 @@
       "refund_amount": 6609.29,
       "new_shopping_group": 3.0,
       "cost": 27400.13
+    },
+    {
+      "date": "2026-12-22",
+      "exposure": 177602.0,
+      "exposure_count": 379224.0,
+      "views": 16348.0,
+      "watch_count": 30942.0,
+      "avg_stay_min": 1.87,
+      "comments": 1262.0,
+      "new_live_group": 1.0,
+      "new_fans": 157.0,
+      "prod_exposure": 15280.0,
+      "prod_click": 4211.0,
+      "gmv": 79709.36,
+      "hourly_gmv": 3649.918746910529,
+      "buyers": 791.0,
+      "refund_amount": 6105.26,
+      "new_shopping_group": 4.0,
+      "cost": 31857.86
     }
   ],
-  "fetchedAt": "2026-12-22 07:39:47",
+  "fetchedAt": "2026-12-23 09:28:33",
   "food": {
     "knownDays": [
       {
@@ -21388,35 +21439,75 @@
         "card": 2462.0,
         "other": 1249.9,
         "graphic": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "day": 22,
+        "dv": 23599.1,
+        "sp": 10683.55,
+        "duration": 9.02,
+        "gsv": null,
+        "hourly": 2616.31,
+        "roi": 2.21,
+        "live": 17354.0,
+        "short_video": 2428.9,
+        "card": 2188.7,
+        "other": 1627.5,
+        "graphic": 0.0
       }
     ],
     "latest": {
-      "date": "2026-12-21",
-      "day": 21,
-      "b": 17581.9,
-      "c": 7578.18,
-      "d": 12072.3,
-      "e": 1797.7,
-      "f": 2462.0,
-      "g": 1249.9,
+      "date": "2026-12-22",
+      "day": 22,
+      "b": 23599.1,
+      "c": 10683.55,
+      "d": 17354.0,
+      "e": 2428.9,
+      "f": 2188.7,
+      "g": 1627.5,
       "h": 0.0,
       "duration": 9.02,
-      "hourly": 1949.21,
+      "hourly": 2616.31,
       "gsv": null,
-      "roi": 2.32
+      "roi": 2.21
     },
     "targetGmv": 700000,
     "targetGsv": 720000.0,
-    "gapGmv": 249249.69,
+    "gapGmv": 225650.59,
     "gapGsv": 720000.0,
     "monthly": {
-      "gmv": 450750.31,
-      "spend": 199782.78,
+      "gmv": 474349.41,
+      "spend": 210466.33,
       "gsv": 0.0,
-      "duration": 202.57,
-      "roi": 2.26
+      "duration": 211.59,
+      "roi": 2.25
     },
     "funnel": {
+      "exposure": 39418.0,
+      "exposure_count": 75644.0,
+      "views": 4063.0,
+      "watch_count": 6382.0,
+      "prod_exposure": 3819.0,
+      "prod_click": 1544.0,
+      "buyers": 209.0,
+      "comments": 98.0,
+      "new_live_group": 0.0,
+      "new_fans": 32.0,
+      "new_shopping_group": 1.0,
+      "avg_stay_min": 1.29,
+      "rate_view": 10.31,
+      "rate_prod_exposure": 93.99,
+      "rate_click": 40.43,
+      "rate_buy": 13.54,
+      "rate_total": 0.53,
+      "rate_watch_buy": 3.27,
+      "interactions": 131.0,
+      "rate_watch_view_times": 8.44,
+      "rate_watch_interaction": 2.05,
+      "rate_exposure_interaction": 0.17,
+      "date": "20261222"
+    },
+    "funnelPrev": {
       "exposure": 32582.0,
       "exposure_count": 61442.0,
       "views": 3085.0,
@@ -21440,31 +21531,6 @@
       "rate_watch_interaction": 2.38,
       "rate_exposure_interaction": 0.19,
       "date": "20261221"
-    },
-    "funnelPrev": {
-      "exposure": 36021.0,
-      "exposure_count": 69071.0,
-      "views": 3362.0,
-      "watch_count": 5396.0,
-      "prod_exposure": 3010.0,
-      "prod_click": 1062.0,
-      "buyers": 140.0,
-      "comments": 232.0,
-      "new_live_group": 0.0,
-      "new_fans": 26.0,
-      "new_shopping_group": 0.0,
-      "avg_stay_min": 1.39,
-      "rate_view": 9.33,
-      "rate_prod_exposure": 89.53,
-      "rate_click": 35.28,
-      "rate_buy": 13.18,
-      "rate_total": 0.39,
-      "rate_watch_buy": 2.59,
-      "interactions": 258.0,
-      "rate_watch_view_times": 7.81,
-      "rate_watch_interaction": 4.78,
-      "rate_exposure_interaction": 0.37,
-      "date": "20261220"
     },
     "liveHistory": [
       {
@@ -28946,21 +29012,41 @@
         "refund_amount": 961.42,
         "new_shopping_group": 0,
         "cost": 5943.04
+      },
+      {
+        "date": "2026-12-22",
+        "duration": 9.016666666666667,
+        "exposure": 39418.0,
+        "exposure_count": 75644.0,
+        "views": 4063.0,
+        "watch_count": 6382.0,
+        "avg_stay_min": 1.29,
+        "comments": 98.0,
+        "new_live_group": 0,
+        "new_fans": 32.0,
+        "prod_exposure": 3819.0,
+        "prod_click": 1544.0,
+        "gmv": 17200.2,
+        "hourly_gmv": 1349.7881700554528,
+        "buyers": 209.0,
+        "refund_amount": 1316.71,
+        "new_shopping_group": 1.0,
+        "cost": 8852.07
       }
     ],
     "anchors": [
       {
-        "name": "刘勤",
-        "gmv": 3649.0,
-        "spend": 2006.15,
-        "roi": 1.82,
+        "name": "陈梦婷",
+        "gmv": 7648.0,
+        "spend": 4164.36,
+        "roi": 1.84,
         "hours": 4.5
       },
       {
-        "name": "陈梦婷",
-        "gmv": 8289.0,
-        "spend": 3936.44,
-        "roi": 2.11,
+        "name": "刘勤",
+        "gmv": 9552.0,
+        "spend": 4686.68,
+        "roi": 2.04,
         "hours": 4.5
       }
     ],
@@ -33958,6 +34044,26 @@
             "gmv": 8289.0,
             "spend": 3936.44,
             "roi": 2.11,
+            "hours": 4.5
+          }
+        ]
+      },
+      {
+        "serial": 46378,
+        "date": "2026-12-22",
+        "anchors": [
+          {
+            "name": "陈梦婷",
+            "gmv": 7648.0,
+            "spend": 4164.36,
+            "roi": 1.84,
+            "hours": 4.5
+          },
+          {
+            "name": "刘勤",
+            "gmv": 9552.0,
+            "spend": 4686.68,
+            "roi": 2.04,
             "hours": 4.5
           }
         ]
